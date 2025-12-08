@@ -1,0 +1,9 @@
+{
+  "name": "wsdm-2026-workshop",
+  "version": "1.0.0",
+  "description": "WSDM 2026 Workshop Series Website",
+  "scripts": {
+    "dev": "npx live-server",
+    "build": "echo 'No build needed for static site'"
+  }
+}
